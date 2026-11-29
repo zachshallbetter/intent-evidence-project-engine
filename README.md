@@ -179,8 +179,6 @@ Documented != Implemented != Tested != Empirically Validated
 
 ---
 
----
-
 ## Citation
 
 If you use this software, please cite:

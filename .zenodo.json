@@ -2,11 +2,12 @@
   "title": "Intent and Evidence Project Engine",
   "version": "0.2.2",
   "upload_type": "software",
-  "description": "Intent and Evidence Project Engine (IEPE) version 0.2.1: a project-agnostic engine for documentation-first, ticket-first, evidence-qualified software engineering with autonomous agents. Intent governs implementation; issues bound authority; promotion requires declared empirical evidence.",
+  "description": "Intent and Evidence Project Engine (IEPE) version 0.2.2: a project-agnostic engine for documentation-first, ticket-first, evidence-qualified software engineering with autonomous agents. Intent governs implementation; issues bound authority; promotion requires declared empirical evidence.",
   "creators": [
     {
       "name": "Shallbetter, Zachary",
-      "orcid": "0009-0009-9450-3429"
+      "orcid": "0009-0009-9450-3429",
+      "affiliation": "Independent Researcher"
     }
   ],
   "keywords": [

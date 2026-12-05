@@ -1,7 +1,7 @@
 # Intent and Evidence Project Engine
 
 **Identifier:** `IEPE-001`  
-**Version:** `0.2.0`
+**Protocol version:** `0.2.0`  
 **Software package release:** `0.2.2`  
 **Status:** `Normative Candidate`  
 **Date:** `2026-10-20`  
@@ -31,14 +31,14 @@ Its rules and tools are designed to make common agent-workflow failures—such a
 
 ---
 
-## ⚡ Single Agentic Adoption Command
+## Single Agentic Adoption Command
 
 To adopt IEPE on any new or existing project, copy and paste this single command block directly into a coding agent or assistant that can edit the repository:
 
 ```text
 Adopt IEPE for this repository.
 Target: ./
-Pinned IEPE source: https://github.com/zachshallbetter/IEPE (v0.2.0)
+Pinned IEPE source: https://github.com/zachshallbetter/intent-evidence-project-engine (v0.2.0)
 Project Intent: "<Describe the core project intent here>"
 Project Mode: existing | new
 Mutation Authority: local-files
@@ -52,7 +52,7 @@ Execution sequence:
 
 ---
 
-## 💡 What is IEPE?
+## What is IEPE?
 
 Modern AI agents write code fast, but without governance they drift from intent, claim completion on broken builds, overwrite existing invariants, or loop indefinitely on missing environment capabilities.
 
@@ -66,7 +66,7 @@ IEPE provides a deterministic operating layer beneath any agent:
 
 ---
 
-## 🔗 The Governing Chain
+## The Governing Chain
 
 Every material change must preserve complete lineage from intent to promotion:
 
@@ -84,7 +84,7 @@ Intent
 
 ---
 
-## 📖 Quick Links & Documentation Index
+## Quick Links & Documentation Index
 
 | Document | Purpose |
 | :--- | :--- |
@@ -98,7 +98,7 @@ Intent
 
 ---
 
-## 🛠️ Quickstart CLI
+## Quickstart CLI
 
 ### Installation
 
@@ -124,7 +124,7 @@ iepe-init new \
   --project-id project.example \
   --project-name "Example Project" \
   --intent "The core outcome this project exists to cause." \
-  --protocol-source "https://github.com/zachshallbetter/IEPE" \
+  --protocol-source "https://github.com/zachshallbetter/intent-evidence-project-engine" \
   --protocol-revision "v0.2.0"
 ```
 
@@ -184,7 +184,7 @@ Documented != Implemented != Tested != Empirically Validated
 If you use this software, please cite:
 
 > Shallbetter, Z. (2026). *Intent and Evidence Project Engine* (Version 0.2.2) [Computer software].
-> https://github.com/zachshallbetter/IEPE
+> https://github.com/zachshallbetter/intent-evidence-project-engine
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff). Related research: [Foundations of Computational Interaction](https://doi.org/10.5281/zenodo.23290488); related software: [Fundamental](https://doi.org/10.5281/zenodo.20989937).
 

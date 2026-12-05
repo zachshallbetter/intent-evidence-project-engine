@@ -23,7 +23,7 @@ For the universal single-file cheat-sheet and adoption protocol, see [`docs/REFE
 ```text
 Adopt IEPE for this repository.
 Target: ./
-Pinned IEPE source: https://github.com/zachshallbetter/IEPE (v0.2.0)
+Pinned IEPE source: https://github.com/zachshallbetter/intent-evidence-project-engine (v0.2.0)
 Project Intent: "<Describe the core project intent here>"
 Project Mode: existing | new
 Mutation Authority: local-files

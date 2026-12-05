@@ -13,7 +13,7 @@ Copy and paste this single command block into any AI agent chat interface (Curso
 ```text
 Adopt IEPE for this repository.
 Target: ./
-Pinned IEPE source: https://github.com/zachshallbetter/IEPE (v0.2.0)
+Pinned IEPE source: https://github.com/zachshallbetter/intent-evidence-project-engine (v0.2.0)
 Project Intent: "<Describe the core project intent here>"
 Project Mode: existing | new
 Mutation Authority: local-files
@@ -155,7 +155,7 @@ iepe-init new \
   --project-id project.name \
   --project-name "Project Name" \
   --intent "Core project intent statement." \
-  --protocol-source "https://github.com/zachshallbetter/IEPE" \
+  --protocol-source "https://github.com/zachshallbetter/intent-evidence-project-engine" \
   --protocol-revision "v0.2.0"
 
 # Validate full schema, template, evidence, and domain-neutrality suite

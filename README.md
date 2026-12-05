@@ -17,7 +17,7 @@ How does intent become authorized work, and what blocks promotion?
 
 ---
 
-# Intent and Evidence Project Engine
+## Overview
 
 **IEPE** is the short name for this project.
 
@@ -25,9 +25,9 @@ How does intent become authorized work, and what blocks promotion?
 [![Protocol Version](https://img.shields.io/badge/Protocol-IEPE--001%20v0.2.0-green.svg)](docs/PROTOCOL.md)
 [![Python Version](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
 
-**IEPE** (Intent and Evidence Project Engine) is an open-source, project-agnostic engine for **documentation-first, ticket-first, evidence-qualified AI software engineering**.
+**IEPE** (Intent and Evidence Project Engine) specifies and implements a project-agnostic governance workflow for intent, bounded work, evidence, and promotion decisions.
 
-It solves the fundamental failure modes of autonomous coding agents: **governance livelocks, infinite retry loops, phantom completions, unverified claims, and lost project context**.
+Its rules and tools are designed to make common agent-workflow failures—such as repeated blocked work, unsupported completion claims, and lost project context—more visible and bounded. The package tests establish behavior of the checked implementation; they do not establish that IEPE prevents these failures across projects.
 
 ---
 
@@ -176,12 +176,6 @@ Documented != Implemented != Tested != Empirically Validated
 | GitHub Issue Templates (8 contract templates, plus bug report and feature request forms) | **Tested** | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) |
 | Conformance Suite (`iepe-validate`) | **Tested** | [`tools/validate.py`](tools/validate.py) |
 | Agent Project Package Compiler | **Tested** | [`tools/compile_package.py`](tools/compile_package.py) |
-
----
-
-## 📄 License
-
-IEPE Core is open-source software licensed under the [Apache License, Version 2.0](LICENSE).
 
 ---
 

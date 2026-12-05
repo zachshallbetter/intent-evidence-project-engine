@@ -27,9 +27,9 @@ CI runs `python3 tools/validate.py` and `python3 -m pytest -v` on every pull req
 - Open a pull request against `main` and fill in the pull request template: what and why, how it was verified, and notes.
 - Record notable changes under `## Unreleased` in [`CHANGELOG.md`](CHANGELOG.md).
 
-## Agent guidance
+## Operating contract
 
-[`AGENTS.md`](AGENTS.md) is the operating contract for coding agents working in this repository; it applies to people as well.
+[`AGENTS.md`](AGENTS.md) is the operating contract for this repository and applies to every contributor.
 
 ## Conduct, support and security
 

@@ -1,5 +1,10 @@
 # Intent and Evidence Project Engine
 
+**Trace how project intent becomes authorized work.** The protocol defines operating governance and the conditions that block promotion.
+
+[![Release](https://img.shields.io/github/v/release/zachshallbetter/intent-evidence-project-engine?label=release)](https://github.com/zachshallbetter/intent-evidence-project-engine/releases/latest) [![citation: CITATION.cff](https://img.shields.io/badge/citation-CITATION.cff-blue)](CITATION.cff) [![CI](https://github.com/zachshallbetter/intent-evidence-project-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/intent-evidence-project-engine/actions/workflows/ci.yml) <br>
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) [![package: 0.2.2](https://img.shields.io/badge/package-0.2.2-1bb39c)](pyproject.toml)
+
 **Identifier:** `IEPE-001`  
 **Protocol version:** `0.2.0`  
 **Software package release:** `0.2.2`  
